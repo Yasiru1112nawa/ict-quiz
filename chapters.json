@@ -1,0 +1,221 @@
+[
+ {
+  "id": "chapter_01",
+  "number": 1,
+  "title": "Information and Communication Technology",
+  "titleSi": "තොරතුරු හා සන්නිවේදන තාක්ෂණය",
+  "description": "ICT මූලධර්ම, දත්ත සහ තොරතුරු, කළමනාකරණය සහ සමාජය වෙත බලපෑම.",
+  "descriptionSi": "ICT මූලධර්ම, දත්ත සහ තොරතුරු, කළමනාකරණය සහ සමාජය වෙත බලපෑම.",
+  "subtopics": [
+   "Data vs Information",
+   "ICT systems",
+   "Information society",
+   "Digital divide",
+   "Ethics and security"
+  ]
+ },
+ {
+  "id": "chapter_02",
+  "number": 2,
+  "title": "Evolution of Computers",
+  "titleSi": "පරිගණකයේ පරිණාමය",
+  "description": "පරම්පරා, වොන් නියුමාන් ආකෘතිය සහ මතකය.",
+  "descriptionSi": "පරම්පරා, වොන් නියුමාන් ආකෘතිය සහ මතකය.",
+  "subtopics": [
+   "Generations",
+   "Classification",
+   "Von Neumann",
+   "Memory hierarchy"
+  ]
+ },
+ {
+  "id": "chapter_03",
+  "number": 3,
+  "title": "Data Representation and Number Systems",
+  "titleSi": "දත්ත නිරූපණය සහ අංක පද්ධති",
+  "description": "Binary, decimal, hexadecimal පරිවර්තන සහ character representation.",
+  "descriptionSi": "Binary, decimal, hexadecimal පරිවර්තන සහ character representation.",
+  "subtopics": [
+   "Binary",
+   "Decimal",
+   "Octal",
+   "Hexadecimal",
+   "Number conversions",
+   "ASCII and Unicode"
+  ]
+ },
+ {
+  "id": "chapter_04",
+  "number": 4,
+  "title": "Digital Logic",
+  "titleSi": "ඩිජිටල් තාර්කිකය",
+  "description": "Logic gates, Boolean expressions සහ truth tables.",
+  "descriptionSi": "Logic gates, Boolean expressions සහ truth tables.",
+  "subtopics": [
+   "AND OR NOT gates",
+   "NAND NOR",
+   "Truth tables",
+   "Boolean algebra",
+   "Logic circuits"
+  ]
+ },
+ {
+  "id": "chapter_05",
+  "number": 5,
+  "title": "Operating Systems and System Software",
+  "titleSi": "මෙහෙයුම් පද්ධති සහ පද්ධති මෘදුකාංග",
+  "description": "Process management, memory management, utilities සහ OS කාර්යයන්.",
+  "descriptionSi": "Process management, memory management, utilities සහ OS කාර්යයන්.",
+  "subtopics": [
+   "OS functions",
+   "Process states",
+   "Memory management",
+   "File systems",
+   "Utility software"
+  ]
+ },
+ {
+  "id": "chapter_06",
+  "number": 6,
+  "title": "Computer Networks",
+  "titleSi": "පරිගණක ජාල",
+  "description": "Network topologies, OSI model, IP addressing සහ network devices.",
+  "descriptionSi": "Network topologies, OSI model, IP addressing සහ network devices.",
+  "subtopics": [
+   "LAN WAN WLAN",
+   "Network topologies",
+   "OSI model",
+   "IP and subnetting",
+   "Routers and switches"
+  ]
+ },
+ {
+  "id": "chapter_07",
+  "number": 7,
+  "title": "Internet and Web Technologies",
+  "titleSi": "අන්තර්ජාලය සහ වෙබ් තාක්ෂණ",
+  "description": "Internet protocols, DNS, web architecture සහ online safety.",
+  "descriptionSi": "Internet protocols, DNS, web architecture සහ online safety.",
+  "subtopics": [
+   "Internet vs Web",
+   "DNS",
+   "HTTP and HTTPS",
+   "Client server model",
+   "Cyber security"
+  ]
+ },
+ {
+  "id": "chapter_08",
+  "number": 8,
+  "title": "Information Systems and Emerging Technologies",
+  "titleSi": "තොරතුරු පද්ධති සහ නවෝත්පාදක තාක්ෂණ",
+  "description": "IS types, cloud computing, AI, IoT සහ data protection.",
+  "descriptionSi": "IS types, cloud computing, AI, IoT සහ data protection.",
+  "subtopics": [
+   "Types of IS",
+   "Cloud service models",
+   "Artificial Intelligence",
+   "Internet of Things",
+   "Green computing"
+  ]
+ },
+ {
+  "id": "chapter_09",
+  "number": 9,
+  "title": "Systems Analysis and Design",
+  "titleSi": "පද්ධති විශ්ලේෂණය සහ නිර්මාණය",
+  "description": "SDLC, requirements, DFD, testing සහ system implementation.",
+  "descriptionSi": "SDLC, requirements, DFD, testing සහ system implementation.",
+  "subtopics": [
+   "SDLC phases",
+   "Feasibility study",
+   "DFD symbols",
+   "Testing methods",
+   "System documentation"
+  ]
+ },
+ {
+  "id": "chapter_10",
+  "number": 10,
+  "title": "Database Management Systems",
+  "titleSi": "දත්ත පදනම් කළමනාකරණ පද්ධති",
+  "description": "ER diagrams, normalization, relational keys සහ SQL.",
+  "descriptionSi": "ER diagrams, normalization, relational keys සහ SQL.",
+  "subtopics": [
+   "Entities and attributes",
+   "Primary and foreign keys",
+   "ER diagrams",
+   "Normalization",
+   "Basic SQL"
+  ]
+ },
+ {
+  "id": "chapter_11",
+  "number": 11,
+  "title": "Programming and Python",
+  "titleSi": "ක්‍රමලේඛනය සහ Python",
+  "description": "Algorithms, flowcharts, Python variables, loops, conditions සහ lists.",
+  "descriptionSi": "Algorithms, flowcharts, Python variables, loops, conditions සහ lists.",
+  "subtopics": [
+   "Algorithms and flowcharts",
+   "Variables and data types",
+   "If conditions",
+   "For and while loops",
+   "Python lists and functions"
+  ]
+ },
+ {
+  "id": "chapter_12",
+  "number": 12,
+  "title": "Web Development with HTML and CSS",
+  "titleSi": "HTML සහ CSS මඟින් වෙබ් සංවර්ධනය",
+  "description": "Semantic HTML, page structure, CSS selectors සහ responsive layouts.",
+  "descriptionSi": "Semantic HTML, page structure, CSS selectors සහ responsive layouts.",
+  "subtopics": [
+   "HTML document structure",
+   "Semantic elements",
+   "Forms and tables",
+   "CSS selectors",
+   "Box model and responsive design"
+  ]
+ },
+ {
+  "id": "chapter_13",
+  "number": 13,
+  "title": "Internet of Things",
+  "titleSi": "සාර්ව ද්‍රව්‍ය අන්තර්ජාලය",
+  "description": "IoT, ක්ෂුද්‍ර පාලක සහ Arduino මූලිකාංග හඳුනාගැනීම",
+  "descriptionSi": "IoT, ක්ෂුද්‍ර පාලක සහ Arduino මූලිකාංග හඳුනාගැනීම",
+  "subtopics": [
+   "Sensor",
+   "Microcontroller",
+   "ADC"
+  ]
+ },
+ {
+  "id": "chapter_14",
+  "number": 14,
+  "title": "New Trends in ICT",
+  "titleSi": "ICT හි නව ප්‍රවණතා",
+  "description": "AI, නියෝජිත පද්ධති සහ නව පරිගණන ආකෘති හඳුනාගැනීම",
+  "descriptionSi": "AI, නියෝජිත පද්ධති සහ නව පරිගණන ආකෘති හඳුනාගැනීම",
+  "subtopics": [
+   "Agent",
+   "Qubit",
+   "Swarm intelligence"
+  ]
+ },
+ {
+  "id": "chapter_15",
+  "number": 15,
+  "title": "E-Commerce",
+  "titleSi": "ඊ වාණිජ්‍යය",
+  "description": "ඊ ව්‍යාපාර ආකෘති, ගෙවීම් සහ ආදායම් ක්‍රම හඳුනාගැනීම",
+  "descriptionSi": "ඊ ව්‍යාපාර ආකෘති, ගෙවීම් සහ ආදායම් ක්‍රම හඳුනාගැනීම",
+  "subtopics": [
+   "B2C",
+   "Payment gateway",
+   "Reverse auction"
+  ]
+ }
+]
