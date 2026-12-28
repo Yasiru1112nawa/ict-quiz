@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "ICT-0101",
+  "chapterId": "chapter_01",
+  "topic": "Data",
+  "question": "ගුණාත්මක දත්තයකට උදාහරණය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "වර්ණය",
+   "ලකුණු",
+   "වයස",
+   "උස"
+  ],
+  "correctAnswer": 0,
+  "explanation": "වර්ණය සංඛ්‍යාවලින් මනිනු නොලැබේ.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0102",
+  "chapterId": "chapter_01",
+  "topic": "Data cycle",
+  "question": "දත්ත රැස් කිරීමට පසු එන පියවර කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "ප්‍රතිදානය",
+   "වලංගුකරණය",
+   "ගබඩා කිරීම",
+   "සැකසුම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "ආදානයට පෙර දත්ත වලංගු කරයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0103",
+  "chapterId": "chapter_01",
+  "topic": "Processing",
+  "question": "තත්කාලීන සැකසුමට උදාහරණය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "වැටුප් සැකසීම",
+   "බිල්පත් සැකසීම",
+   "ATM යන්ත්‍රය",
+   "මාසික වාර්තා"
+  ],
+  "correctAnswer": 2,
+  "explanation": "ATM ගනුදෙනු වහාම සැකසේ.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0104",
+  "chapterId": "chapter_01",
+  "topic": "System",
+  "question": "ROM හි නිහිත වැඩසටහන් හඳුන්වන්නේ?",
+  "questionEn": "",
+  "options": [
+   "දෘඪාංග",
+   "ජීවාංග",
+   "යෙදුම් මෘදුකාංග",
+   "ස්ථිරාංග"
+  ],
+  "correctAnswer": 3,
+  "explanation": "ඒවා Firmware වේ.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0105",
+  "chapterId": "chapter_01",
+  "topic": "Cloud",
+  "question": "මෘදුකාංගයක් සේවාවක් ලෙස සැපයීම කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "SaaS",
+   "IaaS",
+   "PaaS",
+   "LAN"
+  ],
+  "correctAnswer": 0,
+  "explanation": "SaaS = Software as a Service.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0106",
+  "chapterId": "chapter_01",
+  "topic": "Validation",
+  "question": "ලකුණක් 0–100 අතරදැයි බැලීම කුමන පරීක්ෂාවද?",
+  "questionEn": "",
+  "options": [
+   "වර්ග",
+   "පරාස",
+   "ඇති බව",
+   "ද්විත්ව"
+  ],
+  "correctAnswer": 1,
+  "explanation": "සීමාවක් තුළ ඇතිදැයි බලයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0201",
+  "chapterId": "chapter_02",
+  "topic": "Generations",
+  "question": "දෙවන පරම්පරාවේ මූලික උපාංගය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "රික්තක නළ",
+   "ට්‍රාන්සිස්ටර්",
+   "IC",
+   "VLSI"
+  ],
+  "correctAnswer": 1,
+  "explanation": "2 වන පරම්පරාව ට්‍රාන්සිස්ටර් භාවිත කළේය.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0202",
+  "chapterId": "chapter_02",
+  "topic": "History",
+  "question": "පරිගණකයේ පියා ලෙස හැඳින්වෙන්නේ?",
+  "questionEn": "",
+  "options": [
+   "පැස්කල්",
+   "අයිකන්",
+   "බැබේජ්",
+   "මොක්ලි"
+  ],
+  "correctAnswer": 2,
+  "explanation": "චාල්ස් බැබේජ්.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0203",
+  "chapterId": "chapter_02",
+  "topic": "CPU",
+  "question": "තාර්කික මෙහෙයුම් සිදු කරන්නේ?",
+  "questionEn": "",
+  "options": [
+   "ALU",
+   "CU",
+   "PC",
+   "ROM"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Arithmetic and Logic Unit.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0204",
+  "chapterId": "chapter_02",
+  "topic": "Memory",
+  "question": "වේගවත්ම මතකය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "RAM",
+   "වාරක",
+   "දෘඩ තැටිය",
+   "රෙජිස්තර"
+  ],
+  "correctAnswer": 3,
+  "explanation": "රෙජිස්තර CPU තුළම ඇත.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0205",
+  "chapterId": "chapter_02",
+  "topic": "ROM",
+  "question": "විද්‍යුත් ආරෝපණ මගින් මකා නැවත ලිවිය හැක්කේ?",
+  "questionEn": "",
+  "options": [
+   "PROM",
+   "EPROM",
+   "EEPROM",
+   "SRAM"
+  ],
+  "correctAnswer": 2,
+  "explanation": "EEPROM = Electrically Erasable PROM.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0206",
+  "chapterId": "chapter_02",
+  "topic": "Access",
+  "question": "අනුක්‍රමික ප්‍රවේශයට උදාහරණය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "RAM",
+   "චුම්බක පටිය",
+   "Flash drive",
+   "වාරක"
+  ],
+  "correctAnswer": 1,
+  "explanation": "පටියේ දත්ත පිළිවෙළින් කියවයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0301",
+  "chapterId": "chapter_03",
+  "topic": "Number conversions",
+  "question": "Binary 1010 හි decimal අගය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "correctAnswer": 1,
+  "explanation": "1010₂ = (1×8) + (0×4) + (1×2) + (0×1) = 10.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0302",
+  "chapterId": "chapter_03",
+  "topic": "Number conversions",
+  "question": "Decimal 45 හි binary අගය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "101101",
+   "110101",
+   "101011",
+   "100101"
+  ],
+  "correctAnswer": 0,
+  "explanation": "45 = 32 + 8 + 4 + 1, එනම් bit weights 32,16,8,4,2,1 අනුව 101101₂ වේ.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0303",
+  "chapterId": "chapter_03",
+  "topic": "Hexadecimal",
+  "question": "Hexadecimal 2F අගය decimal ලෙස පරිවර්තනය කළ විට ලැබෙන අගය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "31",
+   "45",
+   "47",
+   "215"
+  ],
+  "correctAnswer": 2,
+  "explanation": "2F₁₆ = (2×16) + F₁₆(=15) = 32 + 15 = 47.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0304",
+  "chapterId": "chapter_03",
+  "topic": "ASCII and Unicode",
+  "question": "ASCII සහ Unicode අතර ප්‍රධාන වෙනස කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Unicode යනු programming language එකක් වන අතර ASCII යනු database එකකි",
+   "ASCII වලට සීමිත character set එකක් ඇති අතර Unicode විවිධ භාෂාවල විශාල අකුරු ප්‍රමාණයක් නියෝජනය කළ හැකිය",
+   "ASCII Sinhala අකුරු සියල්ල cover කරයි",
+   "Unicode භාවිතයේදී binary භාවිත නොවේ"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Unicode (උදා: UTF-8 encoding) Sinhala ඇතුළු බොහෝ ලෝක භාෂා සහ symbols cover කරයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0305",
+  "chapterId": "chapter_03",
+  "topic": "Number conversions",
+  "question": "Unsigned 8-bit binary අංකයක ලබා දිය හැකි විශාලතම decimal අගය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "127",
+   "128",
+   "255",
+   "256"
+  ],
+  "correctAnswer": 2,
+  "explanation": "8 bits සියල්ල 1 නම් 2⁸ − 1 = 256 − 1 = 255. (0 සිට ගණන් හෙබි නිසා range 0–255)",
+  "difficulty": "advanced",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0401",
+  "chapterId": "chapter_04",
+  "topic": "AND OR NOT gates",
+  "question": "A = 1, B = 0 නම් A AND B හි ප්‍රතිඵලය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "0",
+   "1",
+   "A",
+   "B"
+  ],
+  "correctAnswer": 0,
+  "explanation": "AND gate එකේ output 1 වන්නේ inputs දෙකම 1 වන විට පමණි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0402",
+  "chapterId": "chapter_04",
+  "topic": "AND OR NOT gates",
+  "question": "A = 0, B = 1 නම් A OR B හි ප්‍රතිඵලය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "0",
+   "1",
+   "False",
+   "Undefined"
+  ],
+  "correctAnswer": 1,
+  "explanation": "OR gate එකේ අවම input එකක් හෝ 1 නම් output 1 වේ.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0403",
+  "chapterId": "chapter_04",
+  "topic": "AND OR NOT gates",
+  "question": "NOT gate එකක් හරහා input 1 ලබා දුන් විට output එක කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "0",
+   "1",
+   "10",
+   "Boolean A"
+  ],
+  "correctAnswer": 0,
+  "explanation": "NOT (inverter) gate එක input අගය ප්‍රතිවිරුද්ධ කරයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0404",
+  "chapterId": "chapter_04",
+  "topic": "NAND NOR",
+  "question": "NAND gate එකක් හරියටම ප්‍රකාශ කරන්නේ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "A AND B හි ප්‍රතිඵලයට NOT ක්‍රියා කිරීම",
+   "A OR B හි ප්‍රතිඵලයට NOT ක්‍රියා කිරීම",
+   "Input දෙකටම AND වෙනම කිරීම",
+   "A XOR B හි ප්‍රතිඵලය"
+  ],
+  "correctAnswer": 0,
+  "explanation": "NAND යනු NOT + AND වන අතර inputs දෙකම 1 වන විට පමණක් output 0 වේ.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0405",
+  "chapterId": "chapter_04",
+  "topic": "Boolean algebra",
+  "question": "Boolean expression: A=1, B=0, C=1 නම් (A AND B) OR C හි අගය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "0",
+   "1",
+   "A",
+   "C"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A AND B = 1×0 = 0. ඉන්පසු 0 OR C(1) = 1.",
+  "difficulty": "advanced",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0501",
+  "chapterId": "chapter_05",
+  "topic": "OS functions",
+  "question": "Operating System එකක process management කාර්යයට අයත් නොවන්නේ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Processes අතර CPU time බෙදා දීම (scheduling)",
+   "Process state නිවැරදිව track කිරීම",
+   "Hardware උණුසුම්කම කළමනාකරණය කිරීම",
+   "Process සිංක්‍රනය (synchronization)"
+  ],
+  "correctAnswer": 2,
+  "explanation": "CPU cooling/thermal hardware handling එක firmware/hardware layer සමඟ සම්බන්ධ නමුත් process scheduling ප්‍රධාන OS duty වේ.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0502",
+  "chapterId": "chapter_05",
+  "topic": "Process states",
+  "question": "A process is waiting for user input. මෙහිදී එය සාමාන්‍යයෙන් කුමන state එකකට යනවාද?",
+  "questionEn": "",
+  "options": [
+   "Running",
+   "Ready",
+   "Blocked (Waiting)",
+   "Terminated"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Input වැනි I/O event එකක් ලබා ගැනීමට බලා සිටින process එක Blocked/Waiting state එකේ පවතී.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0503",
+  "chapterId": "chapter_05",
+  "topic": "Memory management",
+  "question": "Virtual memory භාවිතයේ ප්‍රධාන අදහස කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Physical RAM ප්‍රමාණයට වඩා වැඩි ක්‍රමලේඛන වලට වැඩ කළ හැකි බව පෙනෙන පරිදි secondary storage භාවිත කිරීම",
+   "Virtual memory යනු monitor එකේ display size වැඩි කිරීම",
+   "Hard disk එක සම්පූර්ණයෙන් delete කිරීම",
+   "CPU clock speed දෙගුණ කිරීම"
+  ],
+  "correctAnswer": 0,
+  "explanation": "RAM හි නොතබාගත හැකි pages secondary storage හි page file එකක රඳවා තබා swapping පදනම්ව ක්‍රියාත්මක වේ.",
+  "difficulty": "advanced",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0504",
+  "chapterId": "chapter_05",
+  "topic": "Utility software",
+  "question": "Task Manager වැනි utility එකක් මඟින් පරිශීලකයෙකුට කළ හැකි කාර්යය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "CPU සහ memory භාවිතය බලා running processes එකකින් අවසන් කිරීම",
+   "CPU වල ඇතුළත silicon transistors අලුත්වැඩියා කිරීම",
+   "IP protocol නිර්මාණය කිරීම",
+   "Binary අංක ශ්‍රී ලංකා අකුරු බවට පත් කිරීම"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Task Manager මඟින් running applications/processes monitor කර unresponsive processes අවසන් කළ හැකිය.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0505",
+  "chapterId": "chapter_05",
+  "topic": "File systems",
+  "question": "File system එකක folder/directory structure එකක් භාවිතයේ ප්‍රධාන අරමුණ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "පරිගණකයේ වෝල්ටීයතාවය පාලනය කිරීම",
+   "ගොනු ලොජිකල් අනුපිළිවෙලකට සංවිධානය කර පහසුවෙන් සොයා ගැනීමට සැලසීම",
+   "ගොනුවක size එකට binary අගය එක් කිරීම",
+   "අන්තර්ජාලයට IP address ලබා දීම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Directories ගොනු සහ subfolders ධුරාවලීක අවකාශයක හෝ tree ව්‍යුහයක සංවිධානය කරයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0601",
+  "chapterId": "chapter_06",
+  "topic": "LAN WAN WLAN",
+  "question": "LAN යනු කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "ලෝකය පුරා පරිගණක සම්බන්ධ කරන ප්‍රධානම global network එක",
+   "සාමාන්‍යයෙන් එකම ගොඩනැගිලියක් හෝ පාසලක් වැනි සීමිත භූමි ප්‍රදේශයක පරිගණක ජාලය",
+   "අන්තර්ජාලයෙන් පිටත වෙනම satellite system එකක්",
+   "කුඩා memory card එකක්"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Local Area Network (LAN) සීමිත භූගෝලීය ප්‍රදේශයක පරිගණක සම්බන්ධ කරයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0602",
+  "chapterId": "chapter_06",
+  "topic": "Network topologies",
+  "question": "Star topology එකේ node එකකට physical link ගැටලුවක් වුවහොත් සාමාන්‍යයෙන් වන දේ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "එම node එක පමණක් network හරහා සන්නිවේදනය කර නොහැකි වේ; අනෙක් nodes ක්‍රියාත්මක වේ",
+   "Network එකේ සියලු nodes වහාම නැවතේ",
+   "Central switch එකේ memory ස්වයංක්‍රීයව මැකේ",
+   "දෙකොටසම වැඩි වේගයෙන් වැඩ කරයි"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Star topology හි nodes central switch/hub එකට වෙන වෙනම සම්බන්ධ නිසා එක cable අඩුවක් එම node එකට පමණක් බලපායි.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0603",
+  "chapterId": "chapter_06",
+  "topic": "OSI model",
+  "question": "OSI reference model එකේ layers ගණන කීයද?",
+  "questionEn": "",
+  "options": [
+   "4",
+   "5",
+   "7",
+   "8"
+  ],
+  "correctAnswer": 2,
+  "explanation": "OSI model එකේ Physical, Data Link, Network, Transport, Session, Presentation, Application යන layers 7ක් ඇත.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0604",
+  "chapterId": "chapter_06",
+  "topic": "Routers and switches",
+  "question": "Switch සහ Router අතර සාමාන්‍යයෙන් දැකිය හැකි ප්‍රධාන කාර්යය වෙනස කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Switch local network frames MAC addresses මත forward කරන අතර router different networks අතර IP packets route කරයි",
+   "Switch IP packets විතරක් forward කරන අතර router screen එකකට images පෙන්වයි",
+   "දෙකම පවා ක්‍රියා නොකරන devices වේ",
+   "Switch ක්ෂණිකව internet password සකසයි"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Switch layer 2 (MAC) සමඟ ද, router layer 3 (IP) routing සමඟ ද සම්බන්ධ වේ.",
+  "difficulty": "advanced",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0605",
+  "chapterId": "chapter_06",
+  "topic": "IP and subnetting",
+  "question": "IPv4 address එකක ප්‍රමිතිගත ලිපිගොනු/ලිවීමේ ආකාරය (dotted decimal) නිවැරදි උදාහරණය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "192.168.1.256",
+   "192.168.1.10",
+   "192.168.300.1",
+   "2001:db8::1"
+  ],
+  "correctAnswer": 1,
+  "explanation": "IPv4 octet එකක අගය 0–255 අතර විය යුතුය. 256 සහ 300 වලංගු නොවේ. (2001:db8::1 යනු IPv6 වේ.)",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0701",
+  "chapterId": "chapter_07",
+  "topic": "Internet vs Web",
+  "question": "Internet සහ World Wide Web (WWW) අතර නිවැරදි සම්බන්ධය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Internet යනු global network infrastructure එකක් වන අතර WWW එක ඊට සම්බන්ධ වූ services වලින් එකකි",
+   "Internet සහ WWW සෑම අතිනෙකිනම් හරියටම එක සහමුල්ලේ වෙනම වචන දෙකකි",
+   "WWW යනු physical network cables පමණක් වේ",
+   "Internet යනු HTML ලිපිගොනු විතරක් වේ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Internet යනු networks of networks වන අතර Web යනු HTTP/URLs/HTML මත පදනම් වූ information service එකකි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0702",
+  "chapterId": "chapter_07",
+  "topic": "DNS",
+  "question": "DNS (Domain Name System) එකේ ප්‍රධාන කාර්යය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Passwords encrypt කිරීම",
+   "Domain names (උදා: example.com) IP addresses බවට resolve කිරීම",
+   "Files අඩු ප්‍රමාණයකට compress කිරීම",
+   "CPU clock ස්වයංක්‍රීයව වෙනස් කිරීම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "DNS මඟින් මිනිසුන් මතක තබා ගත හැකි domain නම network එකේ භාවිත IP address එකකට පරිවර්තනය වේ.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0703",
+  "chapterId": "chapter_07",
+  "topic": "HTTP and HTTPS",
+  "question": "HTTPS සාමාන්‍ය HTTP එකට වඩා සුරක්ෂිත වීමට හේතුව කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "HTTPS මඟින් data වේගයෙන් දෙගුණ වන නිසා",
+   "HTTPS එකේ HTTP communication යටතේ TLS encryption සහ authentication භාවිත කරන නිසා",
+   "HTTPS වෙබ් අඩවියේ ප්‍රතිපාදකයෙකු නොමැති නිසා",
+   "HTTPS අතරමැද කිසිවකුට IP තිබිය නොහැකි නිසා"
+  ],
+  "correctAnswer": 1,
+  "explanation": "TLS මඟින් browser සහ server අතර data encrypt කර server identity ට ප්‍රතිභානයක් ලබා දෙයි.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0704",
+  "chapterId": "chapter_07",
+  "topic": "Cyber security",
+  "question": "Phishing attack එකකදී පොදුවේ ක්‍රියාත්මක වන්නේ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "බොරුවට හෝ විශ්වාස සහගත පෙනුමක් ඇති පණිවිඩ/වෙබ් අඩවි මඟින් පරිශීලකයාගේ sensitive තොරතුරු ලබා ගැනීම",
+   "විදුලි සැපයුම නැවැත්වීම",
+   "CPU temperature අඩු කිරීම",
+   "RAM වෙනදාට සවි කිරීම"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Phishing හිදී හුදෙක් link එකක් විශ්වාස නොකර URL එක පරීක්ෂා කිරීම සහ නිල channels මඟින් verify කිරීම වැදගත්ය.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0705",
+  "chapterId": "chapter_07",
+  "topic": "Client server model",
+  "question": "Client-server web model එකකදී browser එකේ කාර්යය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Database records විතරක් දිවාර්ම කිරීම",
+   "HTTP request එකක් යවා server එකෙන් ලැබෙන response එක render කිරීම",
+   "Router එකේ IP addresses නිකුත් කිරීම",
+   "Network cable වලට විදුලි සැපයීම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Browser එක client ලෙස ක්‍රියා කර web server එකෙන් HTML/CSS/JS resources ඉල්ලා ප්‍රදර්ශනය කරයි.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0801",
+  "chapterId": "chapter_08",
+  "topic": "Types of IS",
+  "question": "MIS (Management Information System) හි ප්‍රධාන පරමාර්ථය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "කළමනාකරණයට තීරණ ගැනීම සඳහා summaries සහ reports සපයා දීම",
+   "එකම game එකක් සැමවිටම වේගවත් කිරීම",
+   "Hardware ලිවීමේ භාෂාවක් නිර්මාණය කිරීම",
+   "Network cables පමණක් නිමැවීම"
+  ],
+  "correctAnswer": 0,
+  "explanation": "MIS පද්ධති raw transactions සැකසුම් කර නිර්මාණාත්මක management reports ලෙස නිර්දේශ කරයි.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0802",
+  "chapterId": "chapter_08",
+  "topic": "Cloud service models",
+  "question": "SaaS cloud service model එකට හොඳම උදාහරණය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "ඉන්ටර්නෙට් වෙතින් ලබා දෙන Amazon EC2 වැනි virtual machine එකක් පමණක්",
+   "Google Workspace හෝ Microsoft 365 වැනි browser හරහා භාවිත කරන සම්පූර්ණ application එකක්",
+   "Local computer එකේ power supply එකක්",
+   "Operating system source code එක"
+  ],
+  "correctAnswer": 1,
+  "explanation": "SaaS හිදී software application එක සම්පූර්ණයෙන්ම provider විසින් host කර cloud හරහා පරිශීලකයාට ලබා දේ. (IaaS යනු infrastructure වේ.)",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0803",
+  "chapterId": "chapter_08",
+  "topic": "Internet of Things",
+  "question": "IoT (Internet of Things) පද්ධතියක මූලික වශයෙන් තිබිය යුතු දේ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Sensors/actuators ඇතුළත් physical devices ජාලයට සම්බන්ධ වී දත්ත හුවමාරු කිරීම",
+   "Manual typewriter එකක් සහ අලෙවිසැමාලි පමණක්",
+   "Paper books පමණක් ඇතුළත් ඇඳිරි තැනක්",
+   "කිසිදු network connection එකක් නොමැතිව ක්‍රියා කරන අතරුදුවක්"
+  ],
+  "correctAnswer": 0,
+  "explanation": "IoT devices sensors හරහා environment එකෙන් දත්ත ලබා network හරහා සම්බන්ධ වෙයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0804",
+  "chapterId": "chapter_08",
+  "topic": "Green computing",
+  "question": "Green computing යනු කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "පරිගණක පුවරුව සෑමවිටම green color කිරීම",
+   "පරිගණක සහ ඒවායේ උපාංගයන් නිර්මාණය, භාවිතය සහ අනතුරු නිසි ලෙස සකසා පරිසරයට බලපෑම අඩු කිරීම",
+   "Green color LED lights පමණක් භාවිත කිරීම",
+   "සෑම උපාංගයම සතියකට වෙනස් කිරීම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Energy-efficient hardware, power management සහ e-waste ප්‍රතිචකුවීකරණය green computing ක්ෂේත්‍රයට අයත් වේ.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0805",
+  "chapterId": "chapter_08",
+  "topic": "Artificial Intelligence",
+  "question": "Artificial Intelligence (AI) system එකක ඉගෙනීමේදී training data එකේ ගුණාත්මකභාවය වැදගත් වීමට හේතුව කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Training data හි දෝෂ හෝ bias තිබේ නම් model ප්‍රතිඵලවල ද දෝෂ/bias පරාවර්තනය විය හැකි නිසා",
+   "Computer එකේ weight බර වැඩි කරන නිසා",
+   "Screen resolution වහා වෙනස් වන නිසා",
+   "Data වලට binary අක්ෂර නොමැති නිසා"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Model එක ඉගෙන ගන්නේ නිදර්ශන (patterns) වලින් වන නිසා poor/biased data නොමැති data එකක් එක් ආකාරයක model quality නිර්ධාරයකි.",
+  "difficulty": "advanced",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0901",
+  "chapterId": "chapter_09",
+  "topic": "SDLC phases",
+  "question": "SDLC හි Requirements gathering (අවශ්‍යතා ලබා ගැනීම) අදියරේදී ප්‍රධාන වශයෙන් කරන්නේ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Code ලිවීමට පටන් ගැනීම",
+   "පරිශීලකයන් හා හිමිකරුවන් සමඟ කතාබහ කර system එකට කළ යුතු දේ සහ පිරිවිතර නිර්වචනය කිරීම",
+   "System එක market වෙත යැවීම",
+   "Database tables delete කිරීම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Analysis/requirements රළේදී ශුක්‍රමුත්තු පද්ධති අරමුණ සහ functional/non-functional requirements පිළිබඳ පැහැදිලි understanding එකක් ගොඩනඟයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0902",
+  "chapterId": "chapter_09",
+  "topic": "DFD symbols",
+  "question": "DFD (Data Flow Diagram) එකකදී data store නිරූපණය කිරීමට සාමාන්‍යයෙන් භාවිත කරන symbol එක කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "වෘත්තයක් (Circle)",
+   "තුන්කෝණයක් (Triangle)",
+   "විවෘත පැත්තකින් යුත් චතුරස්‍රයක් (Open-ended rectangle)",
+   "හතරැස් පහළ කැරුම්කුළු කොටුවක්"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Traditional DFD ලකුණුවල data store එකක් නිරූපණය කිරීමට open-ended rectangle (හෝ parallel lines පදනම් කළ ලකුණක්) භාවිත කරයි.",
+  "difficulty": "advanced",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0903",
+  "chapterId": "chapter_09",
+  "topic": "Feasibility study",
+  "question": "Feasibility study එකකදී අයකනා/ආර්ථික ප්‍රශ්නය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "System එක සම්පූර්ණයෙන්ම code කිරීමට පුළුවන්ද?",
+   "System එක නිමැවීමට සහ maintain කිරීමට අදාළ වියදම් සහ සම්පත් පිළිබඳව ව්‍යාපාරයට ප්‍රායෝජනවත්ද?",
+   "Screen එක blue color ද?",
+   "Staff කී දෙනෙක් සිනහවට පැමිණේද?"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Economic feasibility එකින් වියදම්, ආදායම් සහ ප්‍රතිලාභය පරීක්ෂා කරයි.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0904",
+  "chapterId": "chapter_09",
+  "topic": "Testing methods",
+  "question": "Unit testing යනු කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "සම්පූර්ණ පද්ධතියම users ලෙස පරීක්ෂා කිරීම",
+   "Individual modules/components එකිනෙකින් වෙන්වල පරීක්ෂා කිරීම",
+   "User interface colors පරීක්ෂා කිරීම පමණක්",
+   "Software install කිරීම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Unit testing මඟින් functions/classes වැනි කුඩා units වෙන වෙනම නිවැරදිව වැඩ කරනවාදැයි පරීක්ෂා කරයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-0905",
+  "chapterId": "chapter_09",
+  "topic": "SDLC phases",
+  "question": "Prototyping model එකක් භාවිත කිරීමේ ප්‍රධාන ප්‍රතිලාභය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Requirements පැහැදිලි නොවන විට අවධානමෙන් early working model එකක් පෙන්වා පරිශීලක ප්‍රතිපෝෂණය ලබා ගැනීම",
+   "Testing එක සම්පූර්ණයෙන්ම අවශ්‍ය නොවන නිසා",
+   "Documentation අවශ්‍ය නොවන නිසා",
+   "Code ලිවීම උගෙනුම්කුරු දෙයක් නොවන නිසා"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Early prototype එකක් පරිශීලකයෙකුට අතරමැද දැකිය හැකි නිසා අවබෝධය වෙනස්කම් කඩිනම්ව හඳුනා ගත හැකිය.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1001",
+  "chapterId": "chapter_10",
+  "topic": "Primary and foreign keys",
+  "question": "Relational database table එකක Primary Key (ප්‍රාථමික යතුර) එකක් කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Duplicate values ඇති column එකක්",
+   "Table එකේ සෑම record එකම අද්විතීයව හඳුනා ගැනීමට භාවිත කරන, අනන්‍ය (unique) සහ non-null වන field එක",
+   "Table එකේ හමුවන දිගම text column එක",
+   "අනෙක් database එකකට පමණක් සම්බන්ධ වන button එක"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Primary key මඟින් row එකක් අනෙක් rows වලින් සැබවින්ම වෙන්කර හඳුනා ගත හැකි අතර අගය NULL විය නොහැක.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1002",
+  "chapterId": "chapter_10",
+  "topic": "Primary and foreign keys",
+  "question": "Foreign key එකක ප්‍රධාන කාර්යය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "එකම table එකේ rows අනන්‍ය කිරීම",
+   "එක් table එකක record එකක් අනෙක් table එකක primary key එකකට සම්බන්ධ කිරීම සහ referential integrity පවත්වා ගැනීම",
+   "Database password එක ලියුම් කිරීම",
+   "SQL query එකක් අනුලා වේගවත් කිරීම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Foreign key constraints එක් පරිණාමයක් වන records අතර valid relationships පවත්වාගෙන යයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1003",
+  "chapterId": "chapter_10",
+  "topic": "Basic SQL",
+  "question": "SQL මඟින් Student table එකෙන් සියලු columns සහිත records ලබා ගැනීමේ නිවැරදි විධානය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "GET ALL FROM Student",
+   "SELECT * FROM Student;",
+   "FETCH Student ALL;",
+   "FIND * TABLE Student;"
+  ],
+  "correctAnswer": 1,
+  "explanation": "SQL හි SELECT * FROM table_name; විධානය සියලු columns සහ rows ප්‍රතිඵල ලෙස ලබා දේ.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1004",
+  "chapterId": "chapter_10",
+  "topic": "Entities and attributes",
+  "question": "ER diagram එකකදී Entity එකක් නියෝජනය කිරීමට සාමාන්‍යයෙන් භාවිත වන්නේ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "චතුරස්‍රයක් (rectangle)",
+   "තරුවක්",
+   "බිම්එකක් (teardrop) පමණක්",
+   "සරල රේඛාවක් පමණක්"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ER modeling හි entities rectangles මඟිනුත් attributes ovals මඟිනුත් relationships diamonds මඟිනුත් නිරූපණය කරයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1005",
+  "chapterId": "chapter_10",
+  "topic": "Normalization",
+  "question": "1st Normal Form (1NF) යේ අවම අවශ්‍යතාව කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "සෑම cell එකකම atomic (භේදය නොවන/එකම) අගයක් තිබිය යුතුයි; repeating groups තිබිය නොහැක",
+   "සෑම table එකකම columns 10ක් අවම වශයෙන් තිබිය යුතුය",
+   "සෑම table එකකම foreign key එකක් තිබිය නොහැක",
+   "Tables බොහොමයින් වෙන් කිරීම සෑමවිටම වැරදිය"
+  ],
+  "correctAnswer": 0,
+  "explanation": "1NF atomic values අවශ්‍ය කරන නිසා එකම cell එකේ “/” බෙදූ අයකුනු සැලසුම් වශයෙන් comma-separated list එකක් තැබීමෙන් වැළකිය යුතුය.",
+  "difficulty": "advanced",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1101",
+  "chapterId": "chapter_11",
+  "topic": "Operators",
+  "question": "10 // 3 හි අගය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "3.33",
+   "3",
+   "1",
+   "30"
+  ],
+  "correctAnswer": 1,
+  "explanation": "// පූර්ණ බෙදීමයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1102",
+  "chapterId": "chapter_11",
+  "topic": "Bitwise",
+  "question": "10 << 2 හි අගය?",
+  "questionEn": "",
+  "options": [
+   "2",
+   "20",
+   "40",
+   "12"
+  ],
+  "correctAnswer": 2,
+  "explanation": "10 × 4 = 40.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1103",
+  "chapterId": "chapter_11",
+  "topic": "Types",
+  "question": "immutable දත්ත වර්ගය කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "tuple",
+   "list",
+   "dictionary",
+   "set"
+  ],
+  "correctAnswer": 0,
+  "explanation": "tuple වෙනස් කළ නොහැක.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1104",
+  "chapterId": "chapter_11",
+  "topic": "Loops",
+  "question": "range(1, 6, 2) ලබාදෙන අගයන්?",
+  "questionEn": "",
+  "options": [
+   "1,2,3,4,5",
+   "1,3",
+   "1,3,5,7",
+   "1,3,5"
+  ],
+  "correctAnswer": 3,
+  "explanation": "6 ඇතුළත් නොවේ.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1105",
+  "chapterId": "chapter_11",
+  "topic": "Strings",
+  "question": "x = \"Lasitha\" නම් x[0:3] කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Las",
+   "Lasi",
+   "asi",
+   "tha"
+  ],
+  "correctAnswer": 0,
+  "explanation": "ස්ථාන 0, 1, 2.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1106",
+  "chapterId": "chapter_11",
+  "topic": "Files",
+  "question": "පරණ දත්ත නොමකා ගොනුවක අගට ලියන mode එක?",
+  "questionEn": "",
+  "options": [
+   "r",
+   "a",
+   "w",
+   "w+"
+  ],
+  "correctAnswer": 1,
+  "explanation": "a = append.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1201",
+  "chapterId": "chapter_12",
+  "topic": "HTML document structure",
+  "question": "මූලික HTML document එකකදී page title එක browser tab එකේ පෙන්වීමට භාවිත කරන element එක කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "<title>",
+   "<header>",
+   "<caption>",
+   "<h1> පමණක්"
+  ],
+  "correctAnswer": 0,
+  "explanation": "<title> element එක <head> තුළ තබා browser tab සහ bookmarks සඳහා document title එක සපයයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1202",
+  "chapterId": "chapter_12",
+  "topic": "HTML document structure",
+  "question": "<!DOCTYPE html> declaration එකක වැදගත්කම කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "CSS file එකක් ස්වයංක්‍රීයව සාදයි",
+   "Browser එකට මෙම document එක HTML5 ලෙස standards mode හි render කිරීමට නිර්දේශ කරයි",
+   "Database එකට සම්බන්ධ වෙයි",
+   "JavaScript පිටුවෙන් ඉවත් කරයි"
+  ],
+  "correctAnswer": 1,
+  "explanation": "<!DOCTYPE html> කුඩා නොවන browser compatibility භූමිකාවක් වන document type declaration එකකි.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1203",
+  "chapterId": "chapter_12",
+  "topic": "Semantic elements",
+  "question": "HTML වල <main>, <nav>, <article> වැනි semantic elements භාවිත කිරීමේ ප්‍රධාන තාක්ෂණික අරමුණ කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Page එකේ පිටුව කුඩා කිරීම පමණක්",
+   "Content එකේ අර්ථය සහ ව්‍යුහය පැහැදිලි කිරීම (accessibility සහ maintainability වැඩි කිරීම)",
+   "අනිවාර්යයෙන්ම background එක purple කිරීම",
+   "Internet speed මාපනය කිරීම"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Semantic tags මඟින් screen readers සහ developers ලට page එකේ regions පිළිබඳ meaning එක පහසුවෙන් හඳුනා ගත හැකිය.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1204",
+  "chapterId": "chapter_12",
+  "topic": "CSS selectors",
+  "question": "CSS selector එකක class attribute එකක් (“intro”) ඉලක්කම් කිරීමට භාවිත කරන notation එක කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "#intro",
+   ".intro",
+   "*intro",
+   "@intro"
+  ],
+  "correctAnswer": 1,
+  "explanation": "CSS හි class selector එකට පූර්වයේ dot (.) එකක් ද යම් element id එකකට # symbol එකක් ද භාවිත කරයි.",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1205",
+  "chapterId": "chapter_12",
+  "topic": "Box model and responsive design",
+  "question": "CSS Box Model එකේ content එකෙන් පිටතට යන නිවැරදි පිළිවෙල කුමක්ද?",
+  "questionEn": "",
+  "options": [
+   "Margin → Border → Padding → Content",
+   "Content → Padding → Border → Margin",
+   "Content → Border → Margin → Padding",
+   "Padding → Margin → Content → Border"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Content එක වටා පළමුව padding, ඊට පසු border, අවසානයට margin පිහිටයි.",
+  "difficulty": "intermediate",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1301",
+  "chapterId": "chapter_13",
+  "topic": "Internet of Things",
+  "question": "චලනය හඳුනාගන්නා සංවේදකය?",
+  "questionEn": "",
+  "options": [
+   "LDR",
+   "PIR",
+   "ADC",
+   "LED"
+  ],
+  "correctAnswer": 1,
+  "explanation": "නිවැරදි පිළිතුර: PIR",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1302",
+  "chapterId": "chapter_13",
+  "topic": "Internet of Things",
+  "question": "pinMode() සාමාන්‍යයෙන් ලියන්නේ?",
+  "questionEn": "",
+  "options": [
+   "setup()",
+   "loop()",
+   "delay()",
+   "begin()"
+  ],
+  "correctAnswer": 0,
+  "explanation": "නිවැරදි පිළිතුර: setup()",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1303",
+  "chapterId": "chapter_13",
+  "topic": "Internet of Things",
+  "question": "V = IR හි R යනු?",
+  "questionEn": "",
+  "options": [
+   "ධාරාව",
+   "විභවය",
+   "ප්‍රතිරෝධය",
+   "බලය"
+  ],
+  "correctAnswer": 2,
+  "explanation": "නිවැරදි පිළිතුර: ප්‍රතිරෝධය",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1401",
+  "chapterId": "chapter_14",
+  "topic": "New Trends in ICT",
+  "question": "ක්වන්ටම් පරිගණකයේ ඒකකය?",
+  "questionEn": "",
+  "options": [
+   "bit",
+   "byte",
+   "qubit",
+   "pixel"
+  ],
+  "correctAnswer": 2,
+  "explanation": "නිවැරදි පිළිතුර: qubit",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1402",
+  "chapterId": "chapter_14",
+  "topic": "New Trends in ICT",
+  "question": "සාර්වත්‍රික පරිගණනයේ පියා?",
+  "questionEn": "",
+  "options": [
+   "Mark Weiser",
+   "Babbage",
+   "Turing",
+   "Aiken"
+  ],
+  "correctAnswer": 0,
+  "explanation": "නිවැරදි පිළිතුර: Mark Weiser",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1403",
+  "chapterId": "chapter_14",
+  "topic": "New Trends in ICT",
+  "question": "කුරුළු රංචු අධ්‍යයනයෙන් බිහිවූයේ?",
+  "questionEn": "",
+  "options": [
+   "පටල පරිගණනය",
+   "සමූහ බුද්ධිය",
+   "Cloud",
+   "ADC"
+  ],
+  "correctAnswer": 1,
+  "explanation": "නිවැරදි පිළිතුර: සමූහ බුද්ධිය",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1501",
+  "chapterId": "chapter_15",
+  "topic": "E-Commerce",
+  "question": "මාර්ගගතව පමණක් ගනුදෙනු කරන ආකෘතිය?",
+  "questionEn": "",
+  "options": [
+   "Pure brick",
+   "Pure click",
+   "Brick and click",
+   "B2E"
+  ],
+  "correctAnswer": 1,
+  "explanation": "නිවැරදි පිළිතුර: Pure click",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1502",
+  "chapterId": "chapter_15",
+  "topic": "E-Commerce",
+  "question": "පාරිභෝගිකයන් අතර ගනුදෙනු?",
+  "questionEn": "",
+  "options": [
+   "B2B",
+   "G2C",
+   "C2C",
+   "B2E"
+  ],
+  "correctAnswer": 2,
+  "explanation": "නිවැරදි පිළිතුර: C2C",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ },
+ {
+  "id": "ICT-1503",
+  "chapterId": "chapter_15",
+  "topic": "E-Commerce",
+  "question": "සාමාජික ගාස්තුවෙන් ලැබෙන ආදායම?",
+  "questionEn": "",
+  "options": [
+   "ග්‍රාහකත්ව",
+   "දැන්වීම්",
+   "අනුබද්ධ",
+   "විකුණුම්"
+  ],
+  "correctAnswer": 0,
+  "explanation": "නිවැරදි පිළිතුර: ග්‍රාහකත්ව",
+  "difficulty": "beginner",
+  "type": "mcq",
+  "language": "si",
+  "source": "original_practice"
+ }
+]

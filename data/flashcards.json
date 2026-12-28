@@ -1,0 +1,434 @@
+[
+ {
+  "id": "FC-011",
+  "chapterId": "chapter_01",
+  "frontSi": "Data",
+  "front": "Data",
+  "backSi": "සැකසීමකට ලක් නොකළ මූලික කරුණු",
+  "example": "ලකුණු 72, 80"
+ },
+ {
+  "id": "FC-012",
+  "chapterId": "chapter_01",
+  "frontSi": "Information",
+  "front": "Information",
+  "backSi": "සැකසීමෙන් අර්ථවත් වූ දත්ත",
+  "example": "පන්ති සාමාන්‍යය"
+ },
+ {
+  "id": "FC-013",
+  "chapterId": "chapter_01",
+  "frontSi": "Firmware",
+  "front": "Firmware",
+  "backSi": "ROM හි නිහිත වැඩසටහන්",
+  "example": "BIOS"
+ },
+ {
+  "id": "FC-014",
+  "chapterId": "chapter_01",
+  "frontSi": "Batch processing",
+  "front": "Batch processing",
+  "backSi": "දත්ත එකතු කර පසුව එකවර සැකසීම",
+  "example": "වැටුප් පද්ධතිය"
+ },
+ {
+  "id": "FC-015",
+  "chapterId": "chapter_01",
+  "frontSi": "IaaS / PaaS / SaaS",
+  "front": "IaaS / PaaS / SaaS",
+  "backSi": "යටිතල, පසුතල සහ මෘදුකාංග සේවා",
+  "example": "Gmail යනු SaaS"
+ },
+ {
+  "id": "FC-016",
+  "chapterId": "chapter_01",
+  "frontSi": "3R",
+  "front": "3R",
+  "backSi": "Reduce, Reuse, Recycle",
+  "example": "e-අපද්‍රව්‍ය අඩු කිරීම"
+ },
+ {
+  "id": "FC-021",
+  "chapterId": "chapter_02",
+  "frontSi": "1st generation",
+  "front": "1st generation",
+  "backSi": "රික්තක නළ",
+  "example": "ENIAC"
+ },
+ {
+  "id": "FC-022",
+  "chapterId": "chapter_02",
+  "frontSi": "Von Neumann",
+  "front": "Von Neumann",
+  "backSi": "උපදෙස් සහ දත්ත එකම මතකයේ",
+  "example": "Stored program"
+ },
+ {
+  "id": "FC-023",
+  "chapterId": "chapter_02",
+  "frontSi": "PC register",
+  "front": "PC register",
+  "backSi": "ඊළඟ උපදෙසේ ලිපිනය තබාගනී",
+  "example": "Program Counter"
+ },
+ {
+  "id": "FC-024",
+  "chapterId": "chapter_02",
+  "frontSi": "IR",
+  "front": "IR",
+  "backSi": "ක්‍රියාත්මක වන උපදෙස තබාගනී",
+  "example": "Instruction Register"
+ },
+ {
+  "id": "FC-025",
+  "chapterId": "chapter_02",
+  "frontSi": "Volatile memory",
+  "front": "Volatile memory",
+  "backSi": "විදුලිය නැතිවූ විට දත්ත නැතිවේ",
+  "example": "RAM"
+ },
+ {
+  "id": "FC-026",
+  "chapterId": "chapter_02",
+  "frontSi": "Multi-core",
+  "front": "Multi-core",
+  "backSi": "එක් සකසනයක හර දෙකක් හෝ වැඩි ගණනක්",
+  "example": "සමාන්තර සැකසුම"
+ },
+ {
+  "id": "FC-031",
+  "chapterId": "chapter_03",
+  "frontSi": "Binary",
+  "front": "Binary",
+  "backSi": "Binary (Decimal සමඟ සංසන්දනය කරමින්) – දත්ත නිරූපණය සහ අංක පද්ධති තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Data Representation and Number Systems – example 1"
+ },
+ {
+  "id": "FC-032",
+  "chapterId": "chapter_03",
+  "frontSi": "Decimal",
+  "front": "Decimal",
+  "backSi": "Decimal (Octal සමඟ සංසන්දනය කරමින්) – දත්ත නිරූපණය සහ අංක පද්ධති තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Data Representation and Number Systems – example 2"
+ },
+ {
+  "id": "FC-033",
+  "chapterId": "chapter_03",
+  "frontSi": "Octal",
+  "front": "Octal",
+  "backSi": "Octal (Hexadecimal සමඟ සංසන්දනය කරමින්) – දත්ත නිරූපණය සහ අංක පද්ධති තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Data Representation and Number Systems – example 3"
+ },
+ {
+  "id": "FC-041",
+  "chapterId": "chapter_04",
+  "frontSi": "Logic Gates",
+  "front": "AND OR NOT gates",
+  "backSi": "AND: inputs දෙකම 1 නම් output 1. OR: අවම එක input එකක් 1 නම් output 1. NOT: input එක ප්‍රතිවිරුද්ධ කරයි.",
+  "example": "1 AND 1 = 1; 1 OR 0 = 1; NOT 0 = 1"
+ },
+ {
+  "id": "FC-042",
+  "chapterId": "chapter_04",
+  "frontSi": "NAND NOR",
+  "front": "NAND NOR",
+  "backSi": "NAND NOR (Truth tables සමඟ සංසන්දනය කරමින්) – ඩිජිටල් තාර්කිකය තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Digital Logic – example 2"
+ },
+ {
+  "id": "FC-043",
+  "chapterId": "chapter_04",
+  "frontSi": "Truth tables",
+  "front": "Truth tables",
+  "backSi": "Truth tables (Boolean algebra සමඟ සංසන්දනය කරමින්) – ඩිජිටල් තාර්කිකය තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Digital Logic – example 3"
+ },
+ {
+  "id": "FC-051",
+  "chapterId": "chapter_05",
+  "frontSi": "Operating System",
+  "front": "OS functions",
+  "backSi": "Hardware සම්පත් කළමනාකරණය කර user/programmes වලට සේවා ලබා දෙන system software එක. ක්‍රියාවලි: process, memory, file, device management.",
+  "example": "Windows, Linux, Android වැනි OS නිදසුන් දැකිය හැකිය."
+ },
+ {
+  "id": "FC-052",
+  "chapterId": "chapter_05",
+  "frontSi": "Process states",
+  "front": "Process states",
+  "backSi": "Process states (Memory management සමඟ සංසන්දනය කරමින්) – මෙහෙයුම් පද්ධති සහ පද්ධති මෘදුකාංග තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Operating Systems and System Software – example 2"
+ },
+ {
+  "id": "FC-053",
+  "chapterId": "chapter_05",
+  "frontSi": "Memory management",
+  "front": "Memory management",
+  "backSi": "Memory management (File systems සමඟ සංසන්දනය කරමින්) – මෙහෙයුම් පද්ධති සහ පද්ධති මෘදුකාංග තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Operating Systems and System Software – example 3"
+ },
+ {
+  "id": "FC-061",
+  "chapterId": "chapter_06",
+  "frontSi": "Network Scopes",
+  "front": "LAN WAN WLAN",
+  "backSi": "LAN එක සීමිත ප්‍රදේශයකි; WAN එක පිහින සැලසුම් පුරා පවා පතුරන ලෝක ප්‍රමාණයේ network වේ; WLAN එක wireless local network එකකි.",
+  "example": "Patform/office LAN; Internet හරහා සම්බන්ධ branch WAN"
+ },
+ {
+  "id": "FC-062",
+  "chapterId": "chapter_06",
+  "frontSi": "Network topologies",
+  "front": "Network topologies",
+  "backSi": "Network topologies (OSI model සමඟ සංසන්දනය කරමින්) – පරිගණක ජාල තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Computer Networks – example 2"
+ },
+ {
+  "id": "FC-063",
+  "chapterId": "chapter_06",
+  "frontSi": "OSI model",
+  "front": "OSI model",
+  "backSi": "OSI model (IP and subnetting සමඟ සංසන්දනය කරමින්) – පරිගණක ජාල තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Computer Networks – example 3"
+ },
+ {
+  "id": "FC-071",
+  "chapterId": "chapter_07",
+  "frontSi": "Internet vs WWW",
+  "front": "Internet vs Web",
+  "backSi": "Internet යනු global network infrastructure එකයි. WWW යනු එය මත ක්‍රියා කරන web pages සහ links පදනම් කළ information service එකකි.",
+  "example": "Email, online gaming සහ Web සියල්ලම Internet මත ක්‍රියා කළ හැකිය."
+ },
+ {
+  "id": "FC-072",
+  "chapterId": "chapter_07",
+  "frontSi": "DNS",
+  "front": "DNS",
+  "backSi": "DNS (HTTP and HTTPS සමඟ සංසන්දනය කරමින්) – අන්තර්ජාලය සහ වෙබ් තාක්ෂණ තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Internet and Web Technologies – example 2"
+ },
+ {
+  "id": "FC-073",
+  "chapterId": "chapter_07",
+  "frontSi": "HTTP and HTTPS",
+  "front": "HTTP and HTTPS",
+  "backSi": "HTTP and HTTPS (Client server model සමඟ සංසන්දනය කරමින්) – අන්තර්ජාලය සහ වෙබ් තාක්ෂණ තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Internet and Web Technologies – example 3"
+ },
+ {
+  "id": "FC-081",
+  "chapterId": "chapter_08",
+  "frontSi": "Information Systems",
+  "front": "Types of IS",
+  "backSi": "TPS (transactions), MIS (management reports), DSS (decisions) වැනි පද්ධති තොරතුරු කළමනාකරණය සඳහා විවිධ මට්ටම්වලට සේවය කරයි.",
+  "example": "Bank ATM transaction එකක් TPS මඟින් සැකසේ."
+ },
+ {
+  "id": "FC-082",
+  "chapterId": "chapter_08",
+  "frontSi": "Cloud service models",
+  "front": "Cloud service models",
+  "backSi": "Cloud service models (Artificial Intelligence සමඟ සංසන්දනය කරමින්) – තොරතුරු පද්ධති සහ නවෝත්පාදක තාක්ෂණ තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Information Systems and Emerging Technologies – example 2"
+ },
+ {
+  "id": "FC-083",
+  "chapterId": "chapter_08",
+  "frontSi": "Artificial Intelligence",
+  "front": "Artificial Intelligence",
+  "backSi": "Artificial Intelligence (Internet of Things සමඟ සංසන්දනය කරමින්) – තොරතුරු පද්ධති සහ නවෝත්පාදක තාක්ෂණ තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Information Systems and Emerging Technologies – example 3"
+ },
+ {
+  "id": "FC-091",
+  "chapterId": "chapter_09",
+  "frontSi": "SDLC",
+  "front": "SDLC phases",
+  "backSi": "Software Development Life Cycle: Planning → Analysis → Design → Implementation → Testing → Deployment & Maintenance.",
+  "example": "Requirements වෙනස් වුවහොත් නැවත Analysis අදියර බලා ගත හැක."
+ },
+ {
+  "id": "FC-092",
+  "chapterId": "chapter_09",
+  "frontSi": "Feasibility study",
+  "front": "Feasibility study",
+  "backSi": "Feasibility study (DFD symbols සමඟ සංසන්දනය කරමින්) – පද්ධති විශ්ලේෂණය සහ නිර්මාණය තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Systems Analysis and Design – example 2"
+ },
+ {
+  "id": "FC-093",
+  "chapterId": "chapter_09",
+  "frontSi": "DFD symbols",
+  "front": "DFD symbols",
+  "backSi": "DFD symbols (Testing methods සමඟ සංසන්දනය කරමින්) – පද්ධති විශ්ලේෂණය සහ නිර්මාණය තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Systems Analysis and Design – example 3"
+ },
+ {
+  "id": "FC-101",
+  "chapterId": "chapter_10",
+  "frontSi": "Entities and attributes",
+  "front": "Entities and attributes",
+  "backSi": "Entities and attributes (Primary and foreign keys සමඟ සංසන්දනය කරමින්) – දත්ත පදනම් කළමනාකරණ පද්ධති තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Database Management Systems – example 1"
+ },
+ {
+  "id": "FC-102",
+  "chapterId": "chapter_10",
+  "frontSi": "Database Keys",
+  "front": "Primary and foreign keys",
+  "backSi": "Primary key එකක් row එකක් අනන්‍යව හඳුනයි (unique, non-null). Foreign key එකක් table දෙකක් අතර සම්බන්ධයක් සාදයි.",
+  "example": "Student(student_id PK); Result(student_id FK → Student)"
+ },
+ {
+  "id": "FC-103",
+  "chapterId": "chapter_10",
+  "frontSi": "ER diagrams",
+  "front": "ER diagrams",
+  "backSi": "ER diagrams (Normalization සමඟ සංසන්දනය කරමින්) – දත්ත පදනම් කළමනාකරණ පද්ධති තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Database Management Systems – example 3"
+ },
+ {
+  "id": "FC-111",
+  "chapterId": "chapter_11",
+  "frontSi": "break",
+  "front": "break",
+  "backSi": "ලූපය වහාම අවසන් කරයි",
+  "example": "if x == 5: break"
+ },
+ {
+  "id": "FC-112",
+  "chapterId": "chapter_11",
+  "frontSi": "continue",
+  "front": "continue",
+  "backSi": "ඊළඟ වාරයට යයි",
+  "example": "if x == 2: continue"
+ },
+ {
+  "id": "FC-113",
+  "chapterId": "chapter_11",
+  "frontSi": "List",
+  "front": "List",
+  "backSi": "mutable අනුක්‍රමයකි",
+  "example": "[1, 2, 3]"
+ },
+ {
+  "id": "FC-114",
+  "chapterId": "chapter_11",
+  "frontSi": "Dictionary",
+  "front": "Dictionary",
+  "backSi": "key–value යුගල",
+  "example": "{\"Amila\": 1990}"
+ },
+ {
+  "id": "FC-115",
+  "chapterId": "chapter_11",
+  "frontSi": "** කාරකය",
+  "front": "** කාරකය",
+  "backSi": "බලයට නැංවීම",
+  "example": "2 ** 3 = 8"
+ },
+ {
+  "id": "FC-116",
+  "chapterId": "chapter_11",
+  "frontSi": "input()",
+  "front": "input()",
+  "backSi": "string අගයක් ලබාදෙයි",
+  "example": "int(input())"
+ },
+ {
+  "id": "FC-121",
+  "chapterId": "chapter_12",
+  "frontSi": "<!DOCTYPE html> සහ <html>",
+  "front": "HTML document structure",
+  "backSi": "<!DOCTYPE html> browser එකට standards mode එක පවා දැනුම් දෙයි. <html lang=\"si\"> document එකේ root element සහ භාෂාවයි.",
+  "example": "<head> තුළ metadata/<title>; <body> තුළ visible content."
+ },
+ {
+  "id": "FC-122",
+  "chapterId": "chapter_12",
+  "frontSi": "Semantic elements",
+  "front": "Semantic elements",
+  "backSi": "Semantic elements (Forms and tables සමඟ සංසන්දනය කරමින්) – HTML සහ CSS මඟින් වෙබ් සංවර්ධනය තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Web Development with HTML and CSS – example 2"
+ },
+ {
+  "id": "FC-123",
+  "chapterId": "chapter_12",
+  "frontSi": "Forms and tables",
+  "front": "Forms and tables",
+  "backSi": "Forms and tables (CSS selectors සමඟ සංසන්දනය කරමින්) – HTML සහ CSS මඟින් වෙබ් සංවර්ධනය තුළ මෙම සංකල්පය පැහැදිලිව හඳුනා ගැනීම වැදගත්ය. එහි definition එක මතකයට රඳවා උදාහරණයක් සමඟ සිතන්න.",
+  "example": "Web Development with HTML and CSS – example 3"
+ },
+ {
+  "id": "FC-131",
+  "chapterId": "chapter_13",
+  "frontSi": "Sensor",
+  "front": "Sensor",
+  "backSi": "භෞතික තත්ත්වයක වෙනස හඳුනාගනී",
+  "example": "LDR එකකින් අඳුර හඳුනා වීදි ලාම්පුවක් දැල්වීම."
+ },
+ {
+  "id": "FC-132",
+  "chapterId": "chapter_13",
+  "frontSi": "Microcontroller",
+  "front": "Microcontroller",
+  "backSi": "CPU, මතකය සහ I/O එකම චිපයක",
+  "example": "LDR එකකින් අඳුර හඳුනා වීදි ලාම්පුවක් දැල්වීම."
+ },
+ {
+  "id": "FC-133",
+  "chapterId": "chapter_13",
+  "frontSi": "ADC",
+  "front": "ADC",
+  "backSi": "ප්‍රතිසම සංඥා අංකිත බවට හරවයි",
+  "example": "LDR එකකින් අඳුර හඳුනා වීදි ලාම්පුවක් දැල්වීම."
+ },
+ {
+  "id": "FC-141",
+  "chapterId": "chapter_14",
+  "frontSi": "Agent",
+  "front": "Agent",
+  "backSi": "පරිසරයක අරමුණු සපුරන ස්වයංපාලන පද්ධතිය",
+  "example": "සංචාරකයෙකුට කාමර සහ රථ වෙන්කරන බහු නියෝජිත පද්ධතිය."
+ },
+ {
+  "id": "FC-142",
+  "chapterId": "chapter_14",
+  "frontSi": "Qubit",
+  "front": "Qubit",
+  "backSi": "ක්වන්ටම් තොරතුරු ඒකකය",
+  "example": "සංචාරකයෙකුට කාමර සහ රථ වෙන්කරන බහු නියෝජිත පද්ධතිය."
+ },
+ {
+  "id": "FC-143",
+  "chapterId": "chapter_14",
+  "frontSi": "Swarm intelligence",
+  "front": "Swarm intelligence",
+  "backSi": "කුහුඹු, මී මැසි වැනි සමූහ හැසිරීම් ආශ්‍රිත ක්‍රම",
+  "example": "සංචාරකයෙකුට කාමර සහ රථ වෙන්කරන බහු නියෝජිත පද්ධතිය."
+ },
+ {
+  "id": "FC-151",
+  "chapterId": "chapter_15",
+  "frontSi": "B2C",
+  "front": "B2C",
+  "backSi": "ව්‍යාපාරයෙන් පාරිභෝගිකයාට",
+  "example": "Daraz හරහා පාරිභෝගිකයෙකු භාණ්ඩයක් මිලදී ගැනීම."
+ },
+ {
+  "id": "FC-152",
+  "chapterId": "chapter_15",
+  "frontSi": "Payment gateway",
+  "front": "Payment gateway",
+  "backSi": "ආරක්ෂිත මාර්ගගත ගෙවීම් අතුරුමුහුණත",
+  "example": "Daraz හරහා පාරිභෝගිකයෙකු භාණ්ඩයක් මිලදී ගැනීම."
+ },
+ {
+  "id": "FC-153",
+  "chapterId": "chapter_15",
+  "frontSi": "Reverse auction",
+  "front": "Reverse auction",
+  "backSi": "විකුණුම්කරුවන් තරග කරන වෙන්දේසිය",
+  "example": "Daraz හරහා පාරිභෝගිකයෙකු භාණ්ඩයක් මිලදී ගැනීම."
+ }
+]
